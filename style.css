@@ -30,14 +30,14 @@ nav a{
   transition:0.5s
 }
 nav a:hover{
-    background-color:red;
-    color:white;
+    background-color:yellow;
+    color:black;
     transition:0.5s;
     flex:1;
 }
 #banner{
-  background-color:red;
-  color:white;
+  background-color:yellow;
+  color:black;
   padding:20px;
 }
 #body{
@@ -48,7 +48,11 @@ nav a:hover{
   padding:50px;
 }
 #footer{
-  background-color:red;
-  color:white;
+  background-color:yellow;
+  color:black;
   padding:20px;
+}
+#image{
+  justify-content: center;
+  padding: 20px;
 }
