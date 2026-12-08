@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<!-- WD Lesson 2.8: 
-     How can we use flexbox to create a web page layout? -->
-
+<!-- WD Lesson 2.8: How can we use flexbox to create a web page layout? -->
 <!-- Resources 
-     https://www.w3schools.com/css/css_website_layout.asp
-     https://www.w3schools.com/css/css3_flexbox.asp
+https://www.w3schools.com/css/css_website_layout.asp 
+https://www.w3schools.com/css/css3_flexbox.asp 
 -->
 <html>
   <head>
     <title>WD Lesson 2.8A Practical</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
   </head>
-  <body style="background-color: red;"></body>
+  <body style="background-color: red;">
+
   <body>
     <script src="script.js"></script>
+
     <!--Challenge 1: Give the <nav> below a class of container -->
     <nav class="container">
       <a href="index.html">Home</a>
@@ -21,22 +21,51 @@
       <a href="culture.html">Culture</a>
       <a href="places.html">Places and Foods</a>
     </nav>
+
     <!--Challenge 2: Give the <div> below with an id of "banner" a class of container, column and center -->
+      
     <div id="banner" class="container column center">
-      <h1>Culture</h1>
+      <h1> Culture</h1>
       <p>here you can learn about the culture of China</p>
     </div>
+
     <!--Challenge 3: Give the <div> below with an id of "main" a class of container -->
     <div id="main" class="container">
       <!--Challenge 4: Give the <div> below with an id of "body" a class of container and column -->
-      <div id="body">
+      <div id="body" class="container column">
         <p>Chinese culture cares a lot about family and respect. The main language is Mandarin, which uses special characters instead of an alphabet. The biggest holiday is Lunar New Year, when families eat big meals, watch fireworks, and hang red lanterns for good luck. Other popular traditions include Kung Fu, brush painting, and lion dances.</p>
       </div>
       <!--Challenge 5: Give the <div> below with an id of "links" a class of container and column -->
     </div>
-    <div>
-      <img src="https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg"
-    </div>
+
+
+<div class="container" id="image">
+  <div class="container column center">
+    <img src="flag.jpg" width="300">
+    <p>Flag of China</p>
+  </div>
+
+  <div class="container column center">
+    <img src="liondance.jpg" width="300">
+    <p>Map of China</p>
+  </div>
+
+  <div class="container column center">
+    <img src="brushpainting.jpg" width="300">
+    <p>Modern Cityscape</p>
+  </div>
+
+  <div class="container column center">
+    <img src="picture2.jpg" width="300">
+    <p>Natural Scenery</p>
+  </div>
+
+  <div class="container column center">
+    <img src="picture3.jpg" width="300">
+    <p>Historic Architecture</p>
+  </div>
+</div>
+
     <!--Challenge 6: Give the <div> below with an id of "footer" a class of container -->
     <div id="footer" class="container">
       Created by Andrew Chen
