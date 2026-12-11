@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<!-- WD Lesson 2.8: 
-     How can we use flexbox to create a web page layout? -->
-
+<!-- WD Lesson 2.8: How can we use flexbox to create a web page layout? -->
 <!-- Resources 
-     https://www.w3schools.com/css/css_website_layout.asp
-     https://www.w3schools.com/css/css3_flexbox.asp
+https://www.w3schools.com/css/css_website_layout.asp 
+https://www.w3schools.com/css/css3_flexbox.asp 
 -->
 <html>
   <head>
     <title>WD Lesson 2.8A Practical</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
   </head>
-  <body style="background-color: red;"></body>
+  <body style="background-color: red;">
+
   <body>
     <script src="script.js"></script>
+
     <!--Challenge 1: Give the <nav> below a class of container -->
     <nav class="container">
       <a href="index.html">Home</a>
@@ -21,20 +21,52 @@
       <a href="culture.html">Culture</a>
       <a href="places.html">Places and Foods</a>
     </nav>
+
     <!--Challenge 2: Give the <div> below with an id of "banner" a class of container, column and center -->
+      
     <div id="banner" class="container column center">
       <h1>Places and Foods</h1>
-      <p>here you can learn about some famous landmarks and foods</p>
+      <p>here you can learn about some famous places and foods in China</p>
     </div>
+
     <!--Challenge 3: Give the <div> below with an id of "main" a class of container -->
     <div id="main" class="container">
       <!--Challenge 4: Give the <div> below with an id of "body" a class of container and column -->
-      <div id="body">
-        <p>China has many famous places to visit. The Great Wall of China is over 13,000 miles long and was built long ago to protect the country. Other famous places are the Forbidden City in Beijing and the clay soldiers of the Terracotta Army. Some popular Chinese foods include dumplings, fried rice, noodles, and Peking duck.
+      <div id="body" class="container column">
+        <p>China has many famous places to visit. The Great Wall of China is over 13,000 miles long and was built long ago to protect the country. Other famous places are the Forbidden City in Beijing and the clay soldiers of the Terracotta Army. Some popular Chinese foods include dumplings, fried rice, noodles, and Peking duck.</p>
+      </div>
       <!--Challenge 5: Give the <div> below with an id of "links" a class of container and column -->
     </div>
-    </div>
-    
+
+
+<div class="container" id="image">
+  <div class="container column center">
+    <img src="greatwall.jpg" width="300">
+    <p>Flag of China</p>
+  </div>
+
+  <div class="container column center">
+    <img src="forbidden.jpg" width="300">
+    <p>Map of China</p>
+  </div>
+
+  <div class="container column center">
+    <img src="army.jpg" width="300">
+    <p>Modern Cityscape</p>
+  </div>
+
+  <div class="container column center">
+    <img src="picture2.jpg" width="300">
+    <p>Natural Scenery</p>
+  </div>
+
+  <div class="container column center">
+    <img src="picture3.jpg" width="300">
+    <p>Historic Architecture</p>
+  </div>
+</div>
+
+    <!--Challenge 6: Give the <div> below with an id of "footer" a class of container -->
     <div id="footer" class="container">
       Created by Andrew Chen
     </div>
