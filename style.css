@@ -8,21 +8,21 @@ a{
   color:black;
 }
 
-/* Challenge 7: Create a class rule, container that set the display property to flex */
+
 .container{
   display:flex;
 }
 
-/* Challenge 8: Create a class rule, column that set the flex-direction property to column */
+
 .column{
   flex-direction: column;
 }
-/* Challenge 9: Create a class rule, center that set the align-items property to center and the justify-contents to center */
+
 .center{
   align-items: center;
   justify-content: center;
 }
-/* Challenge 10: Modify the below CSS rule in order set the flex property for all the hyperlinks in the nav element to 1 */
+
 nav a{
   flex:1;
   text-align:center;
@@ -32,7 +32,6 @@ nav a{
 nav a:hover{
     background-color:yellow;
     color:black;
-    transition:0.5s;
     flex:1;
 }
 #banner{
@@ -61,3 +60,12 @@ nav a:hover{
   box-shadow: 0 0 20px yellow;
   filter: brightness(120%);
 }
+.card {
+  background-color: white;
+  color: black;
+  width: 300px;
+  padding: 15px;
+}
+
+
+
