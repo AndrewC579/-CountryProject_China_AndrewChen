@@ -64,7 +64,6 @@ nav a:hover{
   filter: brightness(120%);
 }
 .card {
-  background-color: white;
   color: black;
   width: 300px;
   padding: 15px;
